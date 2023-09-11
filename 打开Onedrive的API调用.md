@@ -1,5 +1,5 @@
 
-首先修改项目配置文件：
+首先修改项目配置文件(如果是老版本的，需要手动加上这句话到配置文件[config.env](https://github.com/Musicminion/e5-toolkit/blob/main/config.env)中)：
 ```
 OUTLOOK_PLUGINAPICALL=false
 ```
