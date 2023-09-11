@@ -1,0 +1,20 @@
+
+首先修改项目配置文件：
+```
+OUTLOOK_PLUGINAPICALL=false
+```
+修改为：
+```
+OUTLOOK_PLUGINAPICALL=true
+```
+
+同时去Azure面板，授权File.Read相关的权限(All最好也加上)：
+<img width="852" alt="截屏2023-09-11 13 12 03" src="https://github.com/Musicminion/e5-toolkit/assets/84625273/a20b5e0f-c409-4f12-981f-ad578e68cffd">
+
+最后，重启项目
+```
+cd ~/e5-toolkit
+sudo docker-compose down # stop all docker containers
+sudo docker-compose pull # repull all images
+sudo docker-compose up -d # start all service about e5
+```
