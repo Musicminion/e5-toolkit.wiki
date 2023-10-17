@@ -1,3 +1,4 @@
+> 为了让调用的API更加多元化，我添加了调用读取Onedrive文件的API，读取过程中，只会读取文件的元信息，比如文件名称、文件大小、文件链接，不会保存也不会转发文件。您可以手动选择是否打开
 
 首先修改项目配置文件(如果是老版本的，需要手动加上这句话到配置文件[config.env](https://github.com/Musicminion/e5-toolkit/blob/main/config.env)中)：
 ```
