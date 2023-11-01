@@ -1,5 +1,7 @@
 > 为了让调用的API更加多元化，我添加了调用读取Onedrive文件的API，读取过程中，只会读取文件的元信息，比如文件名称、文件大小、文件链接，不会保存也不会转发文件。您可以手动选择是否打开
 
+**先确保你用来调用API的账号可以登录office365里面的Onedrive**！有些用户可能担心隐私问题，会单独新开一个组织账号，来专门进行调用，这样的用户，请先去分配许可证！
+
 首先修改项目配置文件(如果是老版本的，需要手动加上这句话到配置文件[config.env](https://github.com/Musicminion/e5-toolkit/blob/main/config.env)中)：
 ```
 OUTLOOK_PLUGINAPICALL=false
